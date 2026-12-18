@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="ARA 1491 Sky Calendar logo">
+<rect width="240" height="240" rx="52" fill="#04121f"/>
+<circle cx="120" cy="120" r="92" fill="none" stroke="#7dd3fc" stroke-width="5"/>
+<circle cx="120" cy="120" r="64" fill="none" stroke="#38bdf8" stroke-width="3" opacity="0.7"/>
+<circle cx="120" cy="120" r="36" fill="none" stroke="#bae6fd" stroke-width="3" opacity="0.55"/>
+<g stroke="#7dd3fc" stroke-width="3" opacity="0.5">
+<line x1="120" y1="120" x2="120" y2="28"/><line x1="120" y1="120" x2="200" y2="74"/>
+<line x1="120" y1="120" x2="200" y2="166"/><line x1="120" y1="120" x2="120" y2="212"/>
+<line x1="120" y1="120" x2="40" y2="166"/><line x1="120" y1="120" x2="40" y2="74"/>
+</g>
+<circle cx="120" cy="28" r="10" fill="#e0f2fe"/>
+<circle cx="184" cy="92" r="9" fill="#7dd3fc"/>
+<circle cx="164" cy="176" r="9" fill="#fbbf24"/>
+<circle cx="66" cy="156" r="8" fill="#7dd3fc"/>
+<circle cx="120" cy="120" r="13" fill="#7dd3fc"/>
+</svg>
